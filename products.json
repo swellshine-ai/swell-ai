@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "name": "Black Top",
+    "price": "349",
+    "sizes": ["S", "M", "L"],
+    "stock": true,
+    "keywords": ["black top", "top", "black"]
+  },
+
+  {
+    "id": 2,
+    "name": "Pink Hoodie",
+    "price": "599",
+    "sizes": ["M", "XL"],
+    "stock": true,
+    "keywords": ["pink hoodie", "hoodie", "pink"]
+  }
+]
