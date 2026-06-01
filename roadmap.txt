@@ -1,0 +1,49 @@
+SWELL AI ROADMAP
+
+PHASE 1
+- Stable Instagram bot
+- Webhook setup
+- Delay system
+- Anti spam system
+- GitHub setup
+
+PHASE 2
+- Permanent hosting
+- Domain connection
+- Stable deployment
+- Auto restart server
+
+PHASE 3
+- Admin dashboard UI
+- Login system
+- Sidebar navigation
+- Dashboard pages
+
+PHASE 4
+- Product management system
+- Product upload
+- Product images
+- Product stock
+- Catalog system
+
+PHASE 5
+- AI training system
+- FAQ database
+- Smart replies
+- AI learning system
+
+PHASE 6
+- Live inbox system
+- Human handover
+- Team management
+
+PHASE 7
+- Order management
+- Customer database
+- Analytics
+- Follow-up automation
+
+PHASE 8
+- Payment system
+- Subscription plans
+- Multi-client SaaS launch

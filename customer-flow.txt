@@ -1,0 +1,35 @@
+SWELL AI CUSTOMER FLOW
+
+1. Customer visits Swell AI website
+
+2. Customer creates account
+
+3. Customer selects subscription plan
+
+4. Customer connects Instagram account
+
+5. Customer uploads products
+
+6. Customer uploads product images
+
+7. Customer adds product prices
+
+8. Customer adds FAQ questions and answers
+
+9. Customer trains AI replies
+
+10. AI starts replying automatically
+
+11. Customer messages appear in dashboard inbox
+
+12. Human team can takeover chats anytime
+
+13. Orders are automatically collected
+
+14. Customer details saved in database
+
+15. Analytics show sales and replies
+
+16. Follow-up automation sends reminders
+
+17. Client manages everything from dashboard

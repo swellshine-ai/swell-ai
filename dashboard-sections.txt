@@ -1,0 +1,41 @@
+SWELL AI DASHBOARD SECTIONS
+
+1. Login Page
+
+2. Dashboard Home
+
+3. Instagram Connection Page
+
+4. Product Management
+
+5. Product Upload Form
+
+6. AI Training Section
+
+7. FAQ Management
+
+8. Live Chat Inbox
+
+9. Human Handover Panel
+
+10. Orders Panel
+
+11. Customer Database
+
+12. Analytics Dashboard
+
+13. Automation Settings
+
+14. Team Management
+
+15. Subscription Billing
+
+16. Settings Page
+
+17. Notifications Panel
+
+18. Catalog Management
+
+19. AI Reply Testing
+
+20. Logout System

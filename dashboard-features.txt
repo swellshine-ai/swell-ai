@@ -1,0 +1,22 @@
+SWELL AI DASHBOARD FEATURES
+
+1. Client Login
+2. Instagram Connect
+3. Product Upload
+4. Product Images
+5. Product Price
+6. Product Stock
+7. AI Auto Reply
+8. FAQ Training
+9. Human Handover
+10. Live Chat Inbox
+11. Analytics Dashboard
+12. Order Collection
+13. Customer Details
+14. Follow-up Automation
+15. Delay System
+16. Anti Spam Protection
+17. Multi Team Access
+18. Subscription Plans
+19. AI Training Panel
+20. Catalog Sharing

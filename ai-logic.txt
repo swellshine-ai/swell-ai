@@ -1,0 +1,41 @@
+SWELL AI REPLY LOGIC
+
+1. Customer sends message
+
+2. AI detects message intent
+
+3. AI checks FAQ database
+
+4. AI checks product database
+
+5. AI checks stock availability
+
+6. AI checks product sizes
+
+7. AI sends product details
+
+8. AI sends product images/catalog
+
+9. AI asks booking confirmation
+
+10. AI collects customer details
+
+11. AI saves order in database
+
+12. AI notifies human team
+
+13. Human team can takeover anytime
+
+14. AI sends follow-up messages
+
+15. AI detects spam users
+
+16. AI delays replies like human
+
+17. AI handles multiple customers safely
+
+18. AI learns custom business replies
+
+19. AI escalates difficult chats to human
+
+20. AI tracks analytics and customer activity
