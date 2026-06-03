@@ -71,11 +71,11 @@ app.post("/webhook", async (req, res) => {
 
     if (activeUsers.has(senderId)) {
 
-      console.log("User already processing");
+  console.log("Resetting stuck user");
 
-      return;
+  activeUsers.delete(senderId);
 
-    }
+}    
 
     activeUsers.add(senderId);
 
