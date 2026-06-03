@@ -62,7 +62,7 @@ app.post("/webhook", async (req, res) => {
 
     }
 
-    const senderId = messaging.sender.id;
+   let senderId = messaging.sender.id;
 
     const messageText = messaging.message.text || "";
 
